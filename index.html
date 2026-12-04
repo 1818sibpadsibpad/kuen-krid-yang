@@ -195,7 +195,7 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
 <div id="gate"><div class="gbox"><div class="gt">ปิดปรับปรุงชั่วคราว</div><div class="gs">ใส่รหัสเพื่อเข้าเล่น</div><input id="gateIn" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="รหัส"></div></div>
 <div id="menu" class="ov">
   <div class="mbg"></div>
-  <div class="ver">v16.67</div>
+  <div class="ver">v16.68</div>
   <div id="mMain" class="mscr"><button id="langBtn" aria-label="Language">🌐</button><button id="toneBtn" type="button">🎨 โทนสี</button><div id="tonePop" class="hidden"><button data-tone="n">ปกติ</button><button data-tone="g">ขาวดำ</button><button data-tone="p">ชมพูประกายม่วง</button></div><div id="langPop" class="hidden" data-notr><button data-l="th">ไทย (Thai)</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zh">中文</button></div>
     <div class="mhead"><div class="mtitle">เอาชีวิตรอด<br><span>18</span> คืนในสวนยาง</div>
     <div class="sub">3-BIT SURVIVAL</div><div class="landtag"><i></i><span class="tl">เวอร์ชันแนวนอน</span><span class="tp">เวอร์ชันแนวตั้ง</span><i></i></div><button id="duoBtn" class="duo"><b class="newtag">ใหม่</b><span id="duoTx">✨ ขยายจอ iPhone Duo</span></button><button id="gbBtn" type="button">📟 หน้าจอเล็กแนวนอน</button></div>
@@ -215,7 +215,8 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
       <li><b>หาของกิน</b> (กล้วย, งูย่าง) หิวแล้วจะเดินช้า</li></ul></div>
     <div class="sec"><h3>🎮 ปุ่ม</h3><ul>
       <li>จอยซ้าย = เดิน · <b>ฟัน</b> · <b>ถีบ</b> · <b>กลิ้ง</b> · <b>มองรอบ</b> · <b>ไฟ</b></li></ul></div>
-    <details class="sec new"><summary>🆕 v16.67</summary><ul><li>ไม้ยาวและตัว T ของแจ็คพอต มีไฮไลท์บางๆ ตามแนวไม้ (มืดก็ยังเห็นจางๆ)</li>
+    <details class="sec new"><summary>🆕 v16.68</summary><ul><li>กระสือตอนคลั่ง (เร็ว 2 เท่า) ยังพุ่งชาร์จได้และมีโอกาสผมพันติดต้นไม้เหมือนตอนเลือด 30% · ตอนติดเวลาเดินปกติ ไม่เร่ง 2 เท่า จะได้มีเวลาไปจับไส้ส่งให้พี่น้อง</li>
+      <li>ไม้ยาวและตัว T ของแจ็คพอต มีไฮไลท์บางๆ ตามแนวไม้ (มืดก็ยังเห็นจางๆ)</li>
       <li>แก้เกมค้างตอนสู้กระหัง (พังทุกเฟรมเมื่อแพรวา/แพมตีโดนกระหัง)</li>
       <li>กระหังไม่ติดยืนบังกระด้งค้างเมื่อโดนบอทรุมตี: จะสะบัดทิ้ง หรือสวนชก/เตะคนตีให้กระเด็น</li><li>กระหังวิ่งเก็บกระด้งไม่วาปแล้ว · ถ้ามีใครขวาง (รวมบอท) จะสุ่มกลิ้งหลบ หรือไล่ชกไล่เตะคนขวางให้กระเด็น แล้ววนหาช่องไปต่อ</li>
       <li>เดินผ่านกองไฟ = สะเก็ดไฟลอยฟุ้งพริ้ว · บอททุกตัวรุมตีกระหังและกระสือเหมือนตีซอมบี้</li>
@@ -846,7 +847,7 @@ const PW_LINES=['ใครเตะฟืนหนูเนี่ย!!!','ระ
 // 10 firewood designs: [length, thickness, bark tone, bend, knots, branch stub, split end]
 const LOGS=[[12,2.6,92,0,1,1,1],[14,3.0,78,.1,2,2,0],[10,2.2,100,-.08,0,1,1],[13,3.4,70,0,3,0,0],[9,2.6,86,.15,1,1,1],[15,2.4,96,-.12,2,2,0],[11,2.8,64,.05,0,1,1],[12,2,104,.18,1,2,0],[13,3.2,82,-.05,2,1,1],[10,3.6,74,.08,1,0,1]];
 const JP_LINES=['อ้าาาาาย ฟีฟ่าคับ?','พอทว่า เลือดมันเปื้อน เด้ คับ ?','อ้าย ถืกกัด บ่อ คับ???','พอทยังบ่เอาจริงสื่อๆ','กรี้ดดดดดดด','อ้ายหิวข้าวบ่อคับ','มีดบ่คมแหม','โอ้ยยยย'];
-let useBot=true,bot=null,hero='fifa';const VERSION='16.67';
+let useBot=true,bot=null,hero='fifa';const VERSION='16.68';
 const FF_LINES=['พอท อยู่ไสวะ?','เลือดเปื้อนเสื้ออ้ายแล้ว','พอท ถืกกัดบ่?','อ้ายยังบ่เอาจริงเด้อ','อ๊ากกกกกก','หิวข้าวเหนียวแล้วพอท','ไม้บ่แข็งแหม','โอ้ยยยย','ไผเห็นเกิบอ้าย','ยายอุโทรมาบ่','น้องยุไสหนิ','เกิบอ้ายเสีย','แพรวายุไส','พอทๆ ทางนี้ๆ','มาแหมะๆ','เอ้อะ!!!'];
 const BOTL=()=>bot&&!bot.jp?FF_LINES:JP_LINES,BOTNAME=()=>bot&&!bot.jp?'ฟีฟ่า':'แจคพอท';
 let night=1,cut=null,smellT=14,wakeFade=0,state='menu',player,zombies,particles,gibs,toasts,kills,gameTime,flashOn,muzzle=0,shake,invertF,spawnT,flowT,hbT,flickT,flickNext,death,dropL,dawn;
@@ -3156,7 +3157,7 @@ function updateN3Play(dt){
   for(const b of BS.slice()){if(state!=='play'&&state!=='n3cine')break;if(N3.step==='frz')break;selB(b);
     if(PRAC&&PDAY&&!['dead','carry','burn','intro','khcarry'].includes(b.state)){pracKrLeave(b,dt);continue;}
     if(!b.frenzy&&state==='play'&&N3.ph==='fight'&&b.hp>0&&b.hp<=b.hpMax*.3&&!['dead','carry','intro'].includes(b.state)){startFrenzy(b);break;}   // under 30%: it goes berserk
-    krHpTick(b,dt);updateBoss(dt*(b.frenzy?2:1));}
+    krHpTick(b,dt);updateBoss(dt*(b.frenzy&&b.state!=='tangle'?2:1));}   // caught in a tree, berserk or not: normal time, so there is a chance to grab its guts
   if(N3.cheer){const C=N3.cheer;C.t+=dt;if(C.t>=C.next&&C.pool.length){C.next=C.t+.7+rnd()*.6;const who=[player,...npcs()].filter(e=>!e.say);if(who.length){const e=who[(rnd()*who.length)|0];sayE(e,C.pool.splice((rnd()*C.pool.length)|0,1)[0]);}}if(C.t>12)N3.cheer=null;}
   if(N3.ph==='fight'){N3.lineT-=dt;if(N3.lineT<=0){N3.lineT=2.2+rnd()*1.6;const H=BS.some(b=>b.teth&&b.teth!=='player'&&b.state!=='dead')?npcs():[];if(H.length){const e=H[(rnd()*H.length)|0];sayE(e,HOLD_LINES[(rnd()*HOLD_LINES.length)|0]);}}}
 }
@@ -3895,7 +3896,7 @@ function updateBoss(dt){const b=B,P=krTgt(b);   // you — or the กระห�
       tx=b.wp.x;ty=b.wp.y;sp=b.angry>0?172:128;
       if(b.cdS<=0&&d<50&&b.rt>.5&&!b.teth){b.state='spin';b.t=0;b.whipped=false;b.cdS=20;b.spinA=null;break;}
       if(d<18&&b.biteCd<=0&&b.rt>.8){b.state='bite';b.t=0;b.bt=0;break;}
-      if(b.rt>2.4&&d<135&&d>28){if(b.cd2<=0&&b.hp<=b.hpMax*.3&&(b.cd1>0||rnd()<.5)){b.state='stare2';b.t=0;b.ph=0;b.rt=0;}else if(b.cd1<=0){b.state='stare1';b.t=0;b.ph=0;b.rt=0;}}
+      if(b.rt>2.4&&d<135&&d>28){if(b.cd2<=0&&(b.hp<=b.hpMax*.3||b.frenzy)&&(b.cd1>0||rnd()<.5)){b.state='stare2';b.t=0;b.ph=0;b.rt=0;}else if(b.cd1<=0){b.state='stare1';b.t=0;b.ph=0;b.rt=0;}}
       break;}
     case 'stare1':case 'stare2':{faceA=ang;blink();b.vx*=.86;b.vy*=.86;if(b.state==='stare2'){const k=Math.min(1,dt*5);b.vx+=(-dx/d*15-b.vx)*k;b.vy+=(-dy/d*15-b.vy)*k;}
       if(b.t>=3){if(b.teth&&b.taut>1.5){if(b.state==='stare1')b.cd1=3.5;else b.cd2=3.5;b.state='roam';b.t=0;b.q=1.2;toast('ไส้ตึง! มันพุ่งไม่ได้');tn('sine',300,120,.2,.1);break;}
