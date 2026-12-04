@@ -195,7 +195,7 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
 <div id="gate"><div class="gbox"><div class="gt">ปิดปรับปรุงชั่วคราว</div><div class="gs">ใส่รหัสเพื่อเข้าเล่น</div><input id="gateIn" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="รหัส"></div></div>
 <div id="menu" class="ov">
   <div class="mbg"></div>
-  <div class="ver">v16.68</div>
+  <div class="ver">v16.69</div>
   <div id="mMain" class="mscr"><button id="langBtn" aria-label="Language">🌐</button><button id="toneBtn" type="button">🎨 โทนสี</button><div id="tonePop" class="hidden"><button data-tone="n">ปกติ</button><button data-tone="g">ขาวดำ</button><button data-tone="p">ชมพูประกายม่วง</button></div><div id="langPop" class="hidden" data-notr><button data-l="th">ไทย (Thai)</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zh">中文</button></div>
     <div class="mhead"><div class="mtitle">เอาชีวิตรอด<br><span>18</span> คืนในสวนยาง</div>
     <div class="sub">3-BIT SURVIVAL</div><div class="landtag"><i></i><span class="tl">เวอร์ชันแนวนอน</span><span class="tp">เวอร์ชันแนวตั้ง</span><i></i></div><button id="duoBtn" class="duo"><b class="newtag">ใหม่</b><span id="duoTx">✨ ขยายจอ iPhone Duo</span></button><button id="gbBtn" type="button">📟 หน้าจอเล็กแนวนอน</button></div>
@@ -215,7 +215,10 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
       <li><b>หาของกิน</b> (กล้วย, งูย่าง) หิวแล้วจะเดินช้า</li></ul></div>
     <div class="sec"><h3>🎮 ปุ่ม</h3><ul>
       <li>จอยซ้าย = เดิน · <b>ฟัน</b> · <b>ถีบ</b> · <b>กลิ้ง</b> · <b>มองรอบ</b> · <b>ไฟ</b></li></ul></div>
-    <details class="sec new"><summary>🆕 v16.68</summary><ul><li>กระสือตอนคลั่ง (เร็ว 2 เท่า) ยังพุ่งชาร์จได้และมีโอกาสผมพันติดต้นไม้เหมือนตอนเลือด 30% · ตอนติดเวลาเดินปกติ ไม่เร่ง 2 เท่า จะได้มีเวลาไปจับไส้ส่งให้พี่น้อง</li>
+    <details class="sec new"><summary>🆕 v16.69</summary><ul><li>ไฮไลท์อาวุธแจ็คพอตสว่างขึ้นนิดหน่อย</li>
+      <li>ฟีฟ่าตอนเป็นบอท ไม่ฆ่าซอมบี้แล้ว แค่ออกไปปกป้องนอกรั้ว: ฟันทีไรแขนขาดทีละข้าง และช้าลงครั้งละ 10% · ยังฟัน กลิ้งหลบ และถีบเหมือนเดิม</li>
+      <li>กระหังชีวิตสุดท้าย บอทฆ่าไม่ได้ ได้แค่ทำให้มึนหรือล้ม</li>
+      <li>กระสือตอนคลั่ง (เร็ว 2 เท่า) ยังพุ่งชาร์จได้และมีโอกาสผมพันติดต้นไม้เหมือนตอนเลือด 30% · ตอนติดเวลาเดินปกติ ไม่เร่ง 2 เท่า จะได้มีเวลาไปจับไส้ส่งให้พี่น้อง</li>
       <li>ไม้ยาวและตัว T ของแจ็คพอต มีไฮไลท์บางๆ ตามแนวไม้ (มืดก็ยังเห็นจางๆ)</li>
       <li>แก้เกมค้างตอนสู้กระหัง (พังทุกเฟรมเมื่อแพรวา/แพมตีโดนกระหัง)</li>
       <li>กระหังไม่ติดยืนบังกระด้งค้างเมื่อโดนบอทรุมตี: จะสะบัดทิ้ง หรือสวนชก/เตะคนตีให้กระเด็น</li><li>กระหังวิ่งเก็บกระด้งไม่วาปแล้ว · ถ้ามีใครขวาง (รวมบอท) จะสุ่มกลิ้งหลบ หรือไล่ชกไล่เตะคนขวางให้กระเด็น แล้ววนหาช่องไปต่อ</li>
@@ -847,7 +850,7 @@ const PW_LINES=['ใครเตะฟืนหนูเนี่ย!!!','ระ
 // 10 firewood designs: [length, thickness, bark tone, bend, knots, branch stub, split end]
 const LOGS=[[12,2.6,92,0,1,1,1],[14,3.0,78,.1,2,2,0],[10,2.2,100,-.08,0,1,1],[13,3.4,70,0,3,0,0],[9,2.6,86,.15,1,1,1],[15,2.4,96,-.12,2,2,0],[11,2.8,64,.05,0,1,1],[12,2,104,.18,1,2,0],[13,3.2,82,-.05,2,1,1],[10,3.6,74,.08,1,0,1]];
 const JP_LINES=['อ้าาาาาย ฟีฟ่าคับ?','พอทว่า เลือดมันเปื้อน เด้ คับ ?','อ้าย ถืกกัด บ่อ คับ???','พอทยังบ่เอาจริงสื่อๆ','กรี้ดดดดดดด','อ้ายหิวข้าวบ่อคับ','มีดบ่คมแหม','โอ้ยยยย'];
-let useBot=true,bot=null,hero='fifa';const VERSION='16.68';
+let useBot=true,bot=null,hero='fifa';const VERSION='16.69';
 const FF_LINES=['พอท อยู่ไสวะ?','เลือดเปื้อนเสื้ออ้ายแล้ว','พอท ถืกกัดบ่?','อ้ายยังบ่เอาจริงเด้อ','อ๊ากกกกกก','หิวข้าวเหนียวแล้วพอท','ไม้บ่แข็งแหม','โอ้ยยยย','ไผเห็นเกิบอ้าย','ยายอุโทรมาบ่','น้องยุไสหนิ','เกิบอ้ายเสีย','แพรวายุไส','พอทๆ ทางนี้ๆ','มาแหมะๆ','เอ้อะ!!!'];
 const BOTL=()=>bot&&!bot.jp?FF_LINES:JP_LINES,BOTNAME=()=>bot&&!bot.jp?'ฟีฟ่า':'แจคพอท';
 let night=1,cut=null,smellT=14,wakeFade=0,state='menu',player,zombies,particles,gibs,toasts,kills,gameTime,flashOn,muzzle=0,shake,invertF,spawnT,flowT,hbT,flickT,flickNext,death,dropL,dawn;
@@ -1038,6 +1041,7 @@ function doHit0(h=player){
   if(!best){if(h===player&&W(h).blunt){const ta=a-(h.swingDir||1)*.3;pamEmbers(h.x+Math.cos(ta)*R0*.85,h.y+Math.sin(ta)*R0*.85,Math.cos(ta),Math.sin(ta),14);}   // แพม: a miss still sheds embers along the arc
     if(h===player&&!sh&&!bh&&!bigHit(h,a,R0,ARC+.15,p>.5?1.5:1))hitPlant(h);return;}
   if(stalkDodge(best,h)){if(h===player)toast('ผีปอบหลบ!');return;}   // the stalker steps back out of the stroke
+  if(fifaHelper(h)){const z=best,d=bd||1,ux=(z.x-h.x)/d,uy=(z.y-h.y)/d;z.aware=6;h.bloody=1;jpCut(z,ux,uy);blood(z.x,z.y,12,5,ux,uy,50);zShove(z,ux,uy);if(near(h,240))sfx.hit();return;}   // ฟีฟ่า as a helper: he keeps them off — an arm at a time, each blow 10% slower — but never kills
   if(h===player&&hero==='pw'&&WHO()==='pw'&&!h.rollT){h.lunge=null;h.hopT=.2;h.hopDx=-Math.cos(a);h.hopDy=-Math.sin(a);h.recoilT=.45;h.cd=1;h.lastSw=performance.now()/1000+.88;h.charging=false;shake=Math.max(shake,2.5);tn('square',1400,700,.12,.12);tn('sine',900,880,.35,.08);}   // แพรวา: the pan bounces back off the zombie — she's thrown 3 m, nearly onto her back, 1 s to recover
   if(h===player&&performance.now()/1000-(h.lastSlow||0)>.7){slowT=.22;h.lastSlow=performance.now()/1000;}
   if(best.burn>0){const z=best,d=bd||1,ux=(z.x-h.x)/d,uy=(z.y-h.y)/d;shake=Math.max(shake,2.5);sfx.hit();sfx.sever();for(let k=0;k<20;k++)sparks.push({x:z.x+(rnd()-.5)*8,y:z.y+(rnd()-.5)*4,h:4+rnd()*12,vx:ux*40+(rnd()-.5)*40,vy:uy*20+(rnd()-.5)*20,vh:10+rnd()*40,life:.4+rnd()*.6});killZ(z,ux,uy,false);toast('ฟันทีเดียว ร่วงเป็นถ่าน!');return;}
@@ -2164,6 +2168,7 @@ function fifaAway(b,ax,ay,D){let l=Math.hypot(ax,ay)||1;ax/=l;ay/=l;let best=nul
   for(const t of[0,.7,-.7,1.4,-1.4,2.1,-2.1,2.8]){const c=Math.cos(t),s=Math.sin(t),dx=ax*c-ay*s,dy=ax*s+ay*c,f=fifaFree(b,dx,dy,D);if(f<0)continue;const sc=f-Math.abs(t)*7;if(sc>bs){bs=sc;best=[dx,dy];}}
   if(!best){const d=Math.hypot(home.cx-b.x,home.cy-b.y)||1;best=[(home.cx-b.x)/d,(home.cy-b.y)/d];}return best;}
 function fifaRoll(b,ax,ay){const d=fifaAway(b,ax,ay,80);b.rollDx=d[0];b.rollDy=d[1];b.rollT=.42;b.rollCd=.85;b.charging=false;b.swingT=0;b.kickT=0;b.kdash=null;b.pendingHit=0;b.hunger=Math.min(1,(b.hunger||0)+.005);if(near(b,240))swPlay(b);}
+function fifaHelper(h){return!!h&&h!==player&&!h.jp&&(h===bot||h===subE)&&!h.courier;}
 function fifaBot(b,dt){
   if(TUT||DAY2){b.rollT=0;return false;}
   const hx=home.cx,hy=home.cy,LR=PFR+FLEASH,inY=inYard(b.x,b.y),g=gatePos(),o=gateOut(),post={x:g.x-o.x*26,y:g.y-o.y*26};
@@ -3429,6 +3434,7 @@ function khDie(k,ux,uy,h){if(k.life>=3)khFeudEnd(k);   // a feud with a krasue l
   else if(k.life===2){k.ks='flyoff';k.h=1;k.vh=0;k.sp=60;const sd=rnd()<.5?-1:1;k.fox=-uy*sd;k.foy=ux*sd;if(h===player)toast('กระหังบินหนีไป… มันจะกลับมาอีก!');for(const t of khLost(k))t.up=true;}
   else{k.ks='dead';k.vx=ux*90;k.vy=uy*90;if(k.pestle){k.pestle=false;KPS.push({x:k.x,y:k.y,h:0,vx:ux*40,vy:uy*40,rot:rnd()*TAU,av:6,own:k,live:false,d:0});}kills++;addExp(5);if(h===player)toast('กระหังตายแล้ว!!');shake=Math.max(shake,6);}}
 function khHurt(k,h,ux,uy){k.hp-=(W(h)||{}).m||1;k.hitF=.15;sfx.hit();shake=Math.max(shake,3);blood(k.x,k.y,8,8,ux,uy,60);
+  if(k.hp<=0&&k.life>=3&&h!==player){k.hp=.5;if(k.ks!=='stun'&&k.ks!=='down3'&&k.ks!=='getup'){if(rnd()<.5){k.ks='stun';k.t=0;k.stT=1.4+rnd()*.6;k.vx=ux*70;k.vy=uy*70;}else{k.ks='down3';k.t=0;k.h=0;k.vx=ux*120;k.vy=uy*120;k.a=Math.atan2(-uy,-ux);wdPlay(k.x,k.y,.5);dustPuff(k.x,k.y,6,ux,uy);}}return;}   // its last life is yours to take: the others can only stun it or put it down
   if(k.hp<=0){khDie(k,ux,uy,h);return;}
   if(k.ks==='crouch'||k.ks==='launch'){if(h===player)toast('ฟันโดนตอนมันจะบิน!');k.ks='hurt';k.t=0;k.h=0;k.vx=ux*70;k.vy=uy*70;}   // caught getting off the ground: the take-off is spoiled
   else if(k.ks==='spin3'||k.ks==='wind3'||k.ks==='smash3'||k.ks==='rec3'||k.ks==='aim3'||k.ks==='fetch3'||k.ks==='threw'||k.ks==='fetch'){k.ks='hurt';k.t=0;k.vx=ux*70;k.vy=uy*70;}}
@@ -5462,7 +5468,7 @@ const OLC=document.createElement('canvas');OLC.width=136;OLC.height=120;const OL
 const OLS=document.createElement('canvas');OLS.width=136;OLS.height=120;const OLSX=OLS.getContext('2d');
 let OL_PASS=false;
 function stkSheen(s,ops){const tl=performance.now()/1000;   // a thin pale line along the top of the wood, faintly lit so it still shows in the dark
-  for(const[c,a,w]of s===lctx?[[s,.24+.06*Math.sin(tl*2.2),.8]]:[[s,.5,.45]]){c.save();if(c===lctx)c.globalCompositeOperation='lighter';c.lineCap='round';c.strokeStyle=`rgba(255,238,205,${a})`;c.lineWidth=w;c.beginPath();
+  for(const[c,a,w]of s===lctx?[[s,.36+.07*Math.sin(tl*2.2),.85]]:[[s,.7,.5]]){c.save();if(c===lctx)c.globalCompositeOperation='lighter';c.lineCap='round';c.strokeStyle=`rgba(255,238,205,${a})`;c.lineWidth=w;c.beginPath();
     for(const o of ops){if(o[5]!=='#2a2018'||o[4]<1.1)continue;c.moveTo(o[0],o[1]-.6);c.lineTo(o[2],o[3]-.6);}c.stroke();c.restore();}}
 function withOutline(s,e,fn){   // crisp dark outline around a character (the thin stick is drawn on top, unoutlined)
   const x0=Math.round(e.x-camX)-68,y0=Math.round(e.y*K-camY)-92;OLX.setTransform(1,0,0,1,0,0);OLX.clearRect(0,0,136,120);OLX.setTransform(1,0,0,1,-x0,-y0);e._stk=null;e._hp=null;OL_PASS=true;try{fn(OLX);}finally{OL_PASS=false;}
