@@ -195,7 +195,7 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
 <div id="gate"><div class="gbox"><div class="gt">ปิดปรับปรุงชั่วคราว</div><div class="gs">ใส่รหัสเพื่อเข้าเล่น</div><input id="gateIn" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="รหัส"></div></div>
 <div id="menu" class="ov">
   <div class="mbg"></div>
-  <div class="ver">v16.76</div>
+  <div class="ver">v16.77</div>
   <div id="mMain" class="mscr"><button id="langBtn" aria-label="Language">🌐</button><button id="toneBtn" type="button">🎨 โทนสี</button><div id="tonePop" class="hidden"><button data-tone="n">ปกติ</button><button data-tone="g">ขาวดำ</button><button data-tone="p">ชมพูประกายม่วง</button></div><div id="langPop" class="hidden" data-notr><button data-l="th">ไทย (Thai)</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zh">中文</button></div>
     <div class="mhead"><div class="mtitle">เอาชีวิตรอด<br><span>18</span> คืนในสวนยาง</div>
     <div class="sub">3-BIT SURVIVAL</div><div class="landtag"><i></i><span class="tl">เวอร์ชันแนวนอน</span><span class="tp">เวอร์ชันแนวตั้ง</span><i></i></div><button id="duoBtn" class="duo"><b class="newtag">ใหม่</b><span id="duoTx">✨ ขยายจอ iPhone Duo</span></button><button id="gbBtn" type="button">📟 หน้าจอเล็กแนวนอน</button></div>
@@ -215,7 +215,10 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
       <li><b>หาของกิน</b> (กล้วย, งูย่าง) หิวแล้วจะเดินช้า</li></ul></div>
     <div class="sec"><h3>🎮 ปุ่ม</h3><ul>
       <li>จอยซ้าย = เดิน · <b>ฟัน</b> · <b>ถีบ</b> · <b>กลิ้ง</b> · <b>มองรอบ</b> · <b>ไฟ</b></li></ul></div>
-    <details class="sec new"><summary>🆕 v16.76</summary><ul><li>กระหังชีวิตที่ 2 มีช่วงวิ่งเก็บกระด้งด้วย: ตอนมึน กระด้งหลุดมือไป 1 ใบ แล้วมันจะวิ่งไปเก็บ</li>
+    <details class="sec new"><summary>🆕 v16.77</summary><ul><li>กระหังวิ่งเก็บกระด้งช้าลงเป็นความเร็วปกติ · มีคนขวาง = กลิ้งหลบ (ไม่หันมาชกแล้ว) · ติดสิ่งกีดขวาง = กระโดดข้ามแบบแพรวา</li>
+      <li>ตายชีวิตแรก: หมุนลูกข่างจนกระด้งหลุดมือ → คลานแบบจิ้งจก → วิ่งเก็บกระด้งใบแรก → กระโดดออก 5 ม. แล้วกลิ้ง → ปาใส่ตัวที่ใกล้ที่สุด</li>
+      <li>แก้กระด้งที่ตกบนพื้นบ้านแล้วหายลอยขึ้นฟ้าเอง</li>
+      <li>กระหังชีวิตที่ 2 มีช่วงวิ่งเก็บกระด้งด้วย: ตอนมึน กระด้งหลุดมือไป 1 ใบ แล้วมันจะวิ่งไปเก็บ</li>
       <li>ระหว่างวิ่งเก็บกระด้ง โดนกวนแค่ครั้งเดียว (ขวางทางหรือตีโดน) ก็ปากระด้งเลย ถ้ายังมีกระด้งในมือ</li>
       <li>กระหังปากระด้ง: กลิ้งถอยออกไปก่อน 5 ม. (ติดรั้ว/กำแพง/ต้นไม้ = กระโดดข้ามไปอีก 5 ม.) แล้วหมุนตัวขว้างจักร กระด้งบินโค้งวงกว้างเกือบ 50 ม. ก่อนวกกลับมาชนเป้า แล้วเด้งต่อเหมือนเดิม</li>
       <li>กระด้งกลางอากาศมีเสียงหวดลมรัวๆ (จากคลิปที่ส่งมา เร่งความเร็ว) · ระหว่างกระด้งยังไม่กลับเข้ามือ ตีกระหังไม่โดน มันหลบได้ทุกที</li>
@@ -860,7 +863,7 @@ const PW_LINES=['ใครเตะฟืนหนูเนี่ย!!!','ระ
 // 10 firewood designs: [length, thickness, bark tone, bend, knots, branch stub, split end]
 const LOGS=[[12,2.6,92,0,1,1,1],[14,3.0,78,.1,2,2,0],[10,2.2,100,-.08,0,1,1],[13,3.4,70,0,3,0,0],[9,2.6,86,.15,1,1,1],[15,2.4,96,-.12,2,2,0],[11,2.8,64,.05,0,1,1],[12,2,104,.18,1,2,0],[13,3.2,82,-.05,2,1,1],[10,3.6,74,.08,1,0,1]];
 const JP_LINES=['อ้าาาาาย ฟีฟ่าคับ?','พอทว่า เลือดมันเปื้อน เด้ คับ ?','อ้าย ถืกกัด บ่อ คับ???','พอทยังบ่เอาจริงสื่อๆ','กรี้ดดดดดดด','อ้ายหิวข้าวบ่อคับ','มีดบ่คมแหม','โอ้ยยยย'];
-let useBot=true,bot=null,hero='fifa';const VERSION='16.76';
+let useBot=true,bot=null,hero='fifa';const VERSION='16.77';
 const FF_LINES=['พอท อยู่ไสวะ?','เลือดเปื้อนเสื้ออ้ายแล้ว','พอท ถืกกัดบ่?','อ้ายยังบ่เอาจริงเด้อ','อ๊ากกกกกก','หิวข้าวเหนียวแล้วพอท','ไม้บ่แข็งแหม','โอ้ยยยย','ไผเห็นเกิบอ้าย','ยายอุโทรมาบ่','น้องยุไสหนิ','เกิบอ้ายเสีย','แพรวายุไส','พอทๆ ทางนี้ๆ','มาแหมะๆ','เอ้อะ!!!'];
 const BOTL=()=>bot&&!bot.jp?FF_LINES:JP_LINES,BOTNAME=()=>bot&&!bot.jp?'ฟีฟ่า':'แจคพอท';
 let night=1,cut=null,smellT=14,wakeFade=0,state='menu',player,zombies,particles,gibs,toasts,kills,gameTime,flashOn,muzzle=0,shake,invertF,spawnT,flowT,hbT,flickT,flickNext,death,dropL,dawn;
@@ -3391,7 +3394,7 @@ const KH_RD=6,KH_HP=3;
 function makeKH(x,y){return{x,y,h:0,a:0,ks:'walk',mode:'approach',t:0,mt:0,hp:KH_HP,life:1,cd:1.2,dcd:2,ph:0,fl:0,vx:0,vy:0,hitF:0,bF:0,bi:1,stk:0,spd:0,hd:[1,0],fa:0,bank:0,wb:0,
   tr:[{on:true,dead:false,hp:4,burn:0},{on:true,dead:false,hp:4,burn:0}],pestle:false,seed:rnd()*100,kh:true,sc:[1,1.1,1.2][(rnd()*3)|0]};}   // three heights: as before, 10% taller, 20% taller
 const khN=k=>(k.tr[0].on?1:0)+(k.tr[1].on?1:0);            // trays on its arms
-const khLost=k=>KTR.filter(t=>t.own===k&&!t.up&&!t.cap);           // its trays lying about
+const khLost=k=>KTR.filter(t=>t.own===k&&!t.rcl&&!t.cap);   // (t.rcl, not t.up: lvUpd writes .up on anything that lands on the hut floor — a tray landing there used to vanish into the sky)           // its trays lying about
 const khShield=k=>k.tr[1].on?1:k.tr[0].on?0:-1;            // the arm it blocks with
 function khReset(){KHS.length=0;KTR.length=0;KPS.length=0;KGF.length=0;KFX.length=0;KZF.length=0;KH_SLOW=0;KH_PUSH=null;}
 function khSlow(sec){KH_SLOW=Math.max(KH_SLOW,performance.now()/1000+sec);}
@@ -3446,7 +3449,7 @@ function khBreak(k,i,burnt){const tr=k.tr[i];tr.on=false;tr.dead=true;tr.burn=0;
 function khDie(k,ux,uy,h){if(k.life>=3)khFeudEnd(k);   // a feud with a krasue lasts until one of them is really dead
   k.t=0;k.h=0;k.hitF=.2;wdPlay(k.x,k.y,.5);
   if(k.life===1){k.ks='top';k.da=Math.atan2(uy,ux);k.a=k.da;k.fl=0;k.shit=null;k.vx=ux*40;k.vy=uy*40;if(near(k,300))swPlay(k);if(h===player)toast('กระหังล้ม… แต่มันยังไม่ตาย!');}
-  else if(k.life===2){k.ks='flyoff';k.h=1;k.vh=0;k.sp=60;const sd=rnd()<.5?-1:1;k.fox=-uy*sd;k.foy=ux*sd;if(h===player)toast('กระหังบินหนีไป… มันจะกลับมาอีก!');for(const t of khLost(k))t.up=true;}
+  else if(k.life===2){k.ks='flyoff';k.h=1;k.vh=0;k.sp=60;const sd=rnd()<.5?-1:1;k.fox=-uy*sd;k.foy=ux*sd;if(h===player)toast('กระหังบินหนีไป… มันจะกลับมาอีก!');for(const t of khLost(k))t.rcl=true;}
   else{k.ks='dead';k.vx=ux*90;k.vy=uy*90;if(k.pestle){k.pestle=false;KPS.push({x:k.x,y:k.y,h:0,vx:ux*40,vy:uy*40,rot:rnd()*TAU,av:6,own:k,live:false,d:0});}kills++;addExp(5);if(h===player)toast('กระหังตายแล้ว!!');shake=Math.max(shake,6);}}
 function khMobSlam(k){if(KH_INV.includes(k.ks)||['wind3','smash3','spin3','threw','stun','down3','getup'].includes(k.ks))return false;
   let cx=0,cy=0,n=0;for(const e of[bot,subE,pam,praewa,player]){if(!e||e.dead||e.hidden)continue;if(Math.hypot(e.x-k.x,e.y-k.y)<45){cx+=e.x;cy+=e.y;n++;}}
@@ -3466,7 +3469,7 @@ function khKnock(k,ux,uy,h){k.ks='tumble';k.t=0;k.vx=ux*95;k.vy=uy*95;k.vh=60;k.
     if(h===player)toast('ฟาดกระหังร่วง! กระด้งหลุดมือ!');}
   else if(h===player)toast('ฟาดกระหังร่วง!');}
 function khHits(h,a,R0,arc,kick){let hit=false;
-  for(const t of KTR){if(t.up||t.cap||t.h>8)continue;const dx=t.x-h.x,dy=t.y-h.y,d=Math.hypot(dx,dy);if(d-4>R0)continue;if(d>6&&Math.abs(angDiff(a,Math.atan2(dy,dx)))>arc+.3)continue;khTrayHit(t,h,a,kick);hit=true;}   // a tray lying on the ground
+  for(const t of KTR){if(t.rcl||t.cap||t.h>8)continue;const dx=t.x-h.x,dy=t.y-h.y,d=Math.hypot(dx,dy);if(d-4>R0)continue;if(d>6&&Math.abs(angDiff(a,Math.atan2(dy,dx)))>arc+.3)continue;khTrayHit(t,h,a,kick);hit=true;}   // a tray lying on the ground
   for(const k of KHS){const st=k.ks;
     if(st==='fetchX'){const dx=k.x-h.x,dy=k.y-h.y,d=Math.hypot(dx,dy);if(d-5<=R0+6&&(d<=8||Math.abs(angDiff(a,Math.atan2(dy,dx)))<=arc+.4)){const sd=angDiff(a,Math.atan2(dy,dx))>=0?1:-1,nx=-Math.sin(a)*sd,ny=Math.cos(a)*sd;k.ks='dodge';k.t=0;k.vx=(nx*.85+Math.cos(a)*.5)*170;k.vy=(ny*.85+Math.sin(a)*.5)*170;k.spin=0;k.spv=(nx>=0?1:-1)*17;swPlay(k);dustPuff(k.x,k.y,3);}continue;}   // after its first death it rolls clear of every blow
     if(st==='capRoll'||st==='capHop'||st==='capSpin'||st==='capW'){if(st==='capW'&&!(k.sdT>0)){const dx=k.x-h.x,dy=k.y-h.y,d=Math.hypot(dx,dy);if(d-5<=R0+6&&(d<=8||Math.abs(angDiff(a,Math.atan2(dy,dx)))<=arc+.4)){const sd=angDiff(a,Math.atan2(dy,dx))>=0?1:-1,nx=-Math.sin(a)*sd,ny=Math.cos(a)*sd;k.vx=(nx*.8+Math.cos(a)*.4)*110;k.vy=(ny*.8+Math.sin(a)*.4)*110;k.sdT=.24;k.spv=(nx>=0?1:-1)*17;swPlay(k);dustPuff(k.x,k.y,3);}}continue;}   // while its tray is out it can't be touched: it slips every blow
@@ -3490,7 +3493,7 @@ function khHits(h,a,R0,arc,kick){let hit=false;
 /* -- loose things: trays, the pestle, fire, zombies sent flying, the others getting out of the way -- */
 function khTraysTick(dt){for(let i=KTR.length-1;i>=0;i--){const t=KTR[i];
     if(t.cap){khCapTray(t,dt);if(t.cap||!KTR.includes(t))continue;}
-    if(t.up){t.h+=(60+t.h*3)*dt;t.fl+=14*dt;if(t.h>230)KTR.splice(i,1);continue;}   // called back: it lifts off after its owner
+    if(t.rcl){t.h+=(60+t.h*3)*dt;t.fl+=14*dt;if(t.h>230)KTR.splice(i,1);continue;}   // called back: it lifts off after its owner
     if(t.rest)continue;const ox=t.x,oy=t.y,v0=Math.hypot(t.vx,t.vy);
     if(v0>.5){moveCircle(t,t.vx*dt,t.vy*dt,3);if(Math.hypot(t.x-ox,t.y-oy)<v0*dt*.4){t.vx*=-.4;t.vy*=-.4;wdPlay(t.x,t.y,.3);}}
     if(t.h>0||t.vh>0){t.vh-=300*dt;t.h+=t.vh*dt;t.fl+=t.fv*dt;t.rot+=(t.av||0)*dt;
@@ -3547,9 +3550,10 @@ function khZTick(dt){for(let i=KZF.length-1;i>=0;i--){const f=KZF[i],z=f.z;if(!z
     if(z.air<=0){z.air=0;z.spin=0;z.kzf=false;collide(z,4);const v=Math.hypot(f.vx,f.vy)||1,ux=f.vx/v,uy=f.vy/v;z.a=Math.atan2(-uy,-ux);z.down={t:.3,T:3.3,kx:ux,ky:uy,sup:true,landed:true,kick:true,px:z.x,py:z.y};z.state='down';z.tilt=0;dustPuff(z.x,z.y,5,ux,uy);if(near(z,300))wdPlay(z.x,z.y,.4);KZF.splice(i,1);}}}
 function khBlocker(k,ux,uy){const P=player,L=[];if(state==='play'&&!P.hidden&&!P.gone&&!P.fly&&!KH_CAM)L.push(P);for(const e of[bot,subE,pam,praewa])if(e&&!e.dead&&!e.down&&!e.courier&&!e.kdg)L.push(e);   // someone standing in its way while it runs for its trays
   let best=null,bd=1e9;for(const e of L){const rx=e.x-k.x,ry=e.y-k.y,al=rx*ux+ry*uy,lat=Math.abs(-rx*uy+ry*ux);if(al<0||al>24||lat>11)continue;if(al<bd){bd=al;best=e;}}return best;}
+function khHopOver(k,ux,uy){if((k.hopN=(k.hopN||0)+1)>4){k.stk=0;return;}k.hopT0=k.t;k.rs0=k.ks;k.ks='capHop';k.t=0;k.hx0=k.x;k.hy0=k.y;k.rx=ux;k.ry=uy;k.hopL=30;k.hopNx=k.rs0;k.stk=0;k.spin=0;k.spv=(ux>=0?1:-1)*14;if(near(k,260))swPlay(k);dustPuff(k.x,k.y,3);}
 function khBlock(k,ux,uy,from){if((k.brcd||0)>0)return false;const e=khBlocker(k,ux,uy);if(!e)return false;k.brcd=1.5;k.rs=from;   // in the way: a roll round them, or a fight
   k.dist=(k.dist||0)+1;if(k.dist>=1&&khCapThrow(k,e))return true;
-  if(rnd()<.5){const sd=rnd()<.5?1:-1,nx=-uy*sd,ny=ux*sd;k.ks='dodge';k.t=0;k.vx=(nx*.85+ux*.5)*150;k.vy=(ny*.85+uy*.5)*150;k.spv=sd*16;if(near(k,260))swPlay(k);return true;}
+  {const sd=rnd()<.5?1:-1,nx=-uy*sd,ny=ux*sd;k.ks='dodge';k.t=0;k.vx=(nx*.85+ux*.5)*150;k.vy=(ny*.85+uy*.5)*150;k.spv=sd*16;if(near(k,260))swPlay(k);return true;}
   k.ks='brawl';k.t=0;k.bt=e;k.ht=.35;k.orb=rnd()<.5?1:-1;if(near(k,300))toast('กระหังหันมาเล่นงานคนที่ขวางทาง!');return true;}
 function khCapThrow(k,e){if(!e||khN(k)<1||(e===player&&(player.hidden||player.gone)))return false;k.dist=0;k.capI=k.tr[0].on?0:1;k.capE=e;{let rx=k.x-e.x,ry=k.y-e.y,l=Math.hypot(rx,ry);if(l<.5){const a=rnd()*TAU;rx=Math.cos(a);ry=Math.sin(a);l=1;}k.rx=rx/l;k.ry=ry/l;}k.ks='capRoll';k.t=0;k.rd=0;k.spin=0;k.spv=(k.rx>=0?1:-1)*17;k.spd=0;k.fl=0;if(near(k,260))swPlay(k);if(!k.rs||k.rs==='brawl')k.rs='fetch';   // enough: a turn on the spot, and the tray goes at them
   if(near(k,300))toast('กระหังหมุนตัวขว้างกระด้ง!');return true;}
@@ -3561,7 +3565,7 @@ function khTop(k,dt){const P=player,hs=k.shit||(k.shit=new Set()),R=30,hit=(e)=>
 function khCapOK(e,k){if(!e)return false;if(e===player)return state==='play'&&!player.hidden&&!player.gone;
   if(zombies.includes(e))return!(e.kzf||e.dieOnLand||e.emerge||e.air>0);if(BS.includes(e))return!['dead','carry','intro','khcarry'].includes(e.state)&&!e.hidden;
   if(KHS.includes(e))return e!==k&&e.h<12&&!['dead','sky','away','gone','krheld','kfall','flyoff'].includes(e.ks);return!e.dead&&!e.hidden&&!e.courier;}
-function khCapNext(t,k,C){let best=null,bd=85;const L=[player,bot,subE,pam,praewa,...zombies,...BS,...KHS];   // the nearest thing it hasn't hit yet — person or monster
+function khCapNext(t,k,C,R){let best=null,bd=R||85;const L=[player,bot,subE,pam,praewa,...zombies,...BS,...KHS];   // the nearest thing it hasn't hit yet — person or monster
   for(const e of L){if(!e||C.hit.has(e)||!khCapOK(e,k)||(e===player&&(player.fly||player.rollT>0)))continue;const d=Math.hypot(e.x-t.x,e.y-t.y);if(d<bd){bd=d;best=e;}}return best;}
 function khCapHit(t,e,ux,uy){const k=t.own;
   if(e===player){const P=player;khDown(P);P.fly={ph:'slide',t:0,vx:ux*160,vy:uy*160,h:0,vh:0,b:3,kh:{T:1.6}};P.fallA=Math.atan2(uy,ux);toast('โดนกระด้งปาใส่ล้มกลิ้ง!');}
@@ -3698,7 +3702,7 @@ function khActors(dt,skip){const P0=player;
     case 'fetch':{const Lt=khLost(k);if(!Lt.length){if(k.life===2){k.ks='walk2';k.t=0;}else khNext(k,P);k.cd=1.2;break;}let tg=Lt[0],td=1e9;for(const t of Lt){const q=Math.hypot(t.x-k.x,t.y-k.y);if(q<td){td=q;tg=t;}}   // its trays are gone: it runs after them, hands out in front, in great bounds…
       let[ux,uy]=pathTo(tg.x,tg.y)||[(tg.x-k.x)/(td||1),(tg.y-k.y)/(td||1)];   // (no more shying away: whoever is in its path gets rolled round or fought — see khBlock)
       if(khBlock(k,ux,uy,'fetch'))break;
-      run(ux,uy,66);if(td<8&&tg.h<4){k.tr[tg.i].on=true;KTR.splice(KTR.indexOf(tg),1);wdPlay(k.x,k.y,.35);if(khN(k)>=2&&near(k,300))toast('กระหังเก็บกระด้งครบแล้ว!');}break;}
+      run(ux,uy,50);if(k.stk>.18){khHopOver(k,ux,uy);if(k.ks==='capHop')break;}if(td<8&&tg.h<4){k.hopN=0;k.tr[tg.i].on=true;KTR.splice(KTR.indexOf(tg),1);wdPlay(k.x,k.y,.35);if(khN(k)>=2&&near(k,300))toast('กระหังเก็บกระด้งครบแล้ว!');}break;}
     case 'crouch':k.a=angLerp(k.a,Math.atan2(dy,dx),dt*6);if(k.t>.5){k.ks='launch';k.t=0;k.vh=60;khFlap(k,.62,.9);}break;   // a squat… (it can be hit now)
     case 'launch':k.vh=Math.min(300,k.vh+900*dt);k.h+=k.vh*dt;flap(7,.6+rnd()*.06);if(k.h>=230){k.ks='sky';k.t=0;k.mt=.7+rnd()*.5;}break;   // …a spring, and ผึบ ผึบ ผึบ — gone up into the dark
     case 'sky':if(k.t>=k.mt&&free&&!P.fly)khGlideIn(k,P);break;   // out of sight, somewhere above
@@ -3739,19 +3743,21 @@ function khActors(dt,skip){const P0=player;
       if(u>=1){k.h=0;khGibAt(k.x,k.y,14,Math.cos(k.a),Math.sin(k.a));{const b=khKrNear(k.x,k.y,14);if(b&&b!==P.kr){khKrDmg(b,.1,Math.cos(k.a),Math.sin(k.a));khKrKnock(b,Math.cos(k.a),Math.sin(k.a),200);khStray(k,b);}}if(P.kr){if(Math.hypot(P.x-k.x,P.y-k.y)<18){khKrDmg(P.kr,.1,Math.cos(k.a),Math.sin(k.a));khKrKnock(P.kr,Math.cos(k.a),Math.sin(k.a),200);}khResume(k);}else if(state==='play'&&P.fly&&P.fly.kh&&!KH_CAM)khKill(k);else khResume(k);}break;}
     /* ---- between lives ---- */
     case 'crawl':slide(6);{const ux=Math.cos(k.a),uy=Math.sin(k.a);moveCircle(k,ux*11*dt,uy*11*dt,5);k.ph+=dt*9;if(k.t>2.2){k.ks='rise';k.t=0;}}break;   // "dead": it drags itself on like a lizard…
-    case 'rise':if(k.t>.5){if(khLost(k).length){k.ks='fetchX';k.t=0;break;}k.ks='flyoff';k.t=0;k.vh=0;k.sp=50;k.fox=-dx/d;k.foy=-dy/d;}break;   // …gets up… (and if its trays are lying about, it goes for them first)
+    case 'rise':if(k.t>.5){if(khLost(k).length){k.ks='fetchX';k.t=0;k.hopN=0;break;}k.ks='flyoff';k.t=0;k.vh=0;k.sp=50;k.fox=-dx/d;k.foy=-dy/d;}break;   // …gets up… (and if its trays are lying about, it goes for them first)
     case 'fetchX':{const Lt=khLost(k);if(!Lt.length){k.ks='flyoff';k.t=0;k.vh=0;k.sp=80;k.fox=-dx/d;k.foy=-dy/d;break;}let tg=Lt[0],td=1e9;for(const t of Lt){const q=Math.hypot(t.x-k.x,t.y-k.y);if(q<td){td=q;tg=t;}}   // three times as fast now, and nothing touches it
       if(k.t>14){k.ks='flyoff';k.t=0;k.vh=0;k.sp=80;k.fox=-dx/d;k.foy=-dy/d;break;}   // can't get to them in time: it leaves them and goes
       let[ux,uy]=pathTo(tg.x,tg.y)||[(tg.x-k.x)/(td||1),(tg.y-k.y)/(td||1)];
       if(khBlock(k,ux,uy,'fetchX'))break;
-      run(ux,uy,70);k.h=0;   // round the fences, through the gate — at a run now, no longer a blur
-      if(td<9&&tg.h<4){k.tr[tg.i].on=true;KTR.splice(KTR.indexOf(tg),1);wdPlay(k.x,k.y,.35);if(!khLost(k).length&&near(k,300))toast('กระหังเก็บกระด้งครบ… บินหนีแล้ว!');}break;}
-    case 'top':{slide(5);k.spd=0;k.a+=dt*16;k.fl=(k.fl||0)+dt*30;khTop(k,dt);if(k.t>=TAU*3/16){k.ks='crawl';k.t=0;k.a=k.da??k.a;k.shit=null;k.vx=Math.cos(k.a)*30;k.vy=Math.sin(k.a)*30;}break;}   // three turns like a top, then down on its belly
+      run(ux,uy,50);k.h=0;if(k.stk>.18){khHopOver(k,ux,uy);if(k.ks==='capHop')break;}
+      if(td<9&&tg.h<4){k.hopN=0;k.tr[tg.i].on=true;KTR.splice(KTR.indexOf(tg),1);wdPlay(k.x,k.y,.35);if(k.x1st){k.x1st=0;const e=khCapNext({x:k.x,y:k.y},k,{hit:new Set()},220);if(e&&khCapThrow(k,e)){k.rs='fetchX';k.ks='capHop';k.t=0;k.hx0=k.x;k.hy0=k.y;k.hopL=40;k.hopNx='capRoll';k.hopd=1;}}else if(!khLost(k).length&&near(k,300))toast('กระหังเก็บกระด้งครบ… บินหนีแล้ว!');break;}   // the first tray back in hand: out five metres, a roll, and let fly at whatever is nearest   // at an ordinary pace now; stuck on something — over it, like แพรวา
+      if(td<9&&tg.h<4){k.hopN=0;k.tr[tg.i].on=true;KTR.splice(KTR.indexOf(tg),1);wdPlay(k.x,k.y,.35);if(!khLost(k).length&&near(k,300))toast('กระหังเก็บกระด้งครบ… บินหนีแล้ว!');}break;}
+    case 'top':{slide(5);k.spd=0;k.a+=dt*16;k.fl=(k.fl||0)+dt*30;khTop(k,dt);if(k.t>=TAU*3/16){{const a0=rnd()*TAU;for(let i=0;i<2;i++){const tr=k.tr[i];if(!tr.on||tr.dead)continue;tr.on=false;const an=a0+i*Math.PI+(rnd()-.5)*1,sp=60+rnd()*12;KTR.push({x:k.x,y:k.y,h:6,vx:Math.cos(an)*sp,vy:Math.sin(an)*sp,vh:50+rnd()*30,fl:rnd()*TAU,fv:(rnd()<.5?-1:1)*(9+rnd()*8),rot:rnd()*TAU,av:(rnd()-.5)*6,own:k,i,b:0});}}k.x1st=1;   // the spin flings both trays off its arms
+      k.ks='crawl';k.t=0;k.a=k.da??k.a;k.shit=null;k.vx=Math.cos(k.a)*30;k.vy=Math.sin(k.a)*30;}break;}   // three turns like a top, then down on its belly
     case 'capRoll':{const ox=k.x,oy=k.y,st=170*dt;moveCircle(k,k.rx*st,k.ry*st,5);const mv=Math.hypot(k.x-ox,k.y-oy);k.rd+=mv;k.spin+=k.spv*dt;k.h=3*Math.abs(Math.sin(k.rd/40*Math.PI));   // 5 m clear of them, rolling
-      if(k.t>.05&&mv<st*.4){k.ks='capHop';k.t=0;k.hx0=k.x;k.hy0=k.y;k.h=0;dustPuff(k.x,k.y,3);break;}   // a fence or a wall in the way: over it
-      if(k.rd>=40||k.t>.6){k.ks='capSpin';k.t=0;k.spin=0;k.h=0;}break;}
-    case 'capHop':{const u=Math.min(1,k.t/.55);k.x=k.hx0+k.rx*48*u;k.y=k.hy0+k.ry*48*u;k.h=Math.sin(Math.PI*u)*24;k.spin+=k.spv*dt*.6;   // up and over, landing 5 m beyond
-      if(u>=1){k.h=0;k.spin=0;collide(k,5);lvUpd(k);wdPlay(k.x,k.y,.5);dustPuff(k.x,k.y,5);k.ks='capSpin';k.t=0;}break;}
+      if(k.t>.05&&mv<st*.4&&!k.hopd){k.ks='capHop';k.t=0;k.hx0=k.x;k.hy0=k.y;k.h=0;dustPuff(k.x,k.y,3);break;}   // a fence or a wall in the way: over it
+      if(k.rd>=40||k.t>.6||(k.hopd&&mv<st*.4&&k.t>.05)){k.ks='capSpin';k.t=0;k.spin=0;k.h=0;k.hopd=0;}break;}
+    case 'capHop':{const u=Math.min(1,k.t/.55),L=k.hopL||48;k.x=k.hx0+k.rx*L*u;k.y=k.hy0+k.ry*L*u;k.h=Math.sin(Math.PI*u)*24;k.spin+=k.spv*dt*.6;   // up and over, landing 5 m beyond
+      if(u>=1){k.h=0;k.spin=0;collide(k,5);lvUpd(k);wdPlay(k.x,k.y,.5);dustPuff(k.x,k.y,5);const nx=k.hopNx||'capSpin';k.hopL=0;k.hopNx=null;k.ks=nx;k.t=(nx==='fetch'||nx==='fetchX')?(k.hopT0||0)+.55:0;if(nx==='capRoll'){k.rd=0;k.spin=0;}}break;}
     case 'capSpin':{k.spd=0;slide(8);k.a+=dt*21;k.fl=(k.fl||0)+dt*24;if(k.t>=.45){const e=k.capE,i=k.capI;if(!k.tr[i].on){k.ks=k.rs||'fetch';k.t=0;break;}k.tr[i].on=false;k.a=Math.atan2(e.y-k.y,e.x-k.x);
       {const x0=k.x+Math.cos(k.a)*6,y0=k.y+Math.sin(k.a)*6,l=Math.hypot(e.x-x0,e.y-y0)||1;KTR.push({x:x0,y:y0,h:9,vx:0,vy:0,vh:0,fl:0,fv:0,rot:0,av:0,own:k,i,b:0,cap:{ph:'arc',e,t:0,x0,y0,ux:(e.x-x0)/l,uy:(e.y-y0)/l,sd:rnd()<.5?1:-1,ws:0}});}k.ks='capW';k.t=0;if(near(k,260))swPlay(k);}break;}
     case 'capW':{k.spd=0;slide(8);if(k.sdT>0){k.sdT-=dt;k.spin+=k.spv*dt;k.h=3*Math.sin(Math.PI*Math.max(0,k.sdT)/.24);}else{k.spin=0;k.h=0;}const ct=KTR.find(t=>t.cap&&t.own===k);if(ct)k.a=angLerp(k.a,Math.atan2(ct.y-k.y,ct.x-k.x),dt*10);k.ph=(k.ph||0)+dt*2;if(!ct||k.t>6.5){k.ks=k.rs||'fetch';k.t=0;k.rs=null;}break;}   // hands up, waiting for it to come back
