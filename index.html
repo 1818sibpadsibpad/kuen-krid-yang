@@ -195,7 +195,7 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
 <div id="gate"><div class="gbox"><div class="gt">ปิดปรับปรุงชั่วคราว</div><div class="gs">ใส่รหัสเพื่อเข้าเล่น</div><input id="gateIn" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="รหัส"></div></div>
 <div id="menu" class="ov">
   <div class="mbg"></div>
-  <div class="ver">v16.72</div>
+  <div class="ver">v16.73</div>
   <div id="mMain" class="mscr"><button id="langBtn" aria-label="Language">🌐</button><button id="toneBtn" type="button">🎨 โทนสี</button><div id="tonePop" class="hidden"><button data-tone="n">ปกติ</button><button data-tone="g">ขาวดำ</button><button data-tone="p">ชมพูประกายม่วง</button></div><div id="langPop" class="hidden" data-notr><button data-l="th">ไทย (Thai)</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zh">中文</button></div>
     <div class="mhead"><div class="mtitle">เอาชีวิตรอด<br><span>18</span> คืนในสวนยาง</div>
     <div class="sub">3-BIT SURVIVAL</div><div class="landtag"><i></i><span class="tl">เวอร์ชันแนวนอน</span><span class="tp">เวอร์ชันแนวตั้ง</span><i></i></div><button id="duoBtn" class="duo"><b class="newtag">ใหม่</b><span id="duoTx">✨ ขยายจอ iPhone Duo</span></button><button id="gbBtn" type="button">📟 หน้าจอเล็กแนวนอน</button></div>
@@ -215,7 +215,8 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
       <li><b>หาของกิน</b> (กล้วย, งูย่าง) หิวแล้วจะเดินช้า</li></ul></div>
     <div class="sec"><h3>🎮 ปุ่ม</h3><ul>
       <li>จอยซ้าย = เดิน · <b>ฟัน</b> · <b>ถีบ</b> · <b>กลิ้ง</b> · <b>มองรอบ</b> · <b>ไฟ</b></li></ul></div>
-    <details class="sec new"><summary>🆕 v16.72</summary><ul><li>กระหังวิ่งเก็บกระด้งแล้วโดนกวนเกิน 2 ครั้ง (ถ้ายังมีกระด้งในมือ) จะหมุนตัวขว้างกระด้งใส่คนกวน (รวมบอท) โดนแล้วล้มกระเด็น กระด้งตีลังกาลอยกลับเข้ามือแบบกัปตันอเมริกา แล้ววิ่งไปเก็บอันอื่นต่อ</li>
+    <details class="sec new"><summary>🆕 v16.73</summary><ul><li>กระด้งที่กระหังปา โดนเป้าแล้วจะเด้งต่อไปโดนตัวที่ใกล้ที่สุดได้อีกสูงสุด 3 ตัว (คน บอท ซอมบี้ ผีปอบ กระสือ กระหังตัวอื่น) ก่อนลอยกลับเข้ามือ</li>
+      <li>กระหังวิ่งเก็บกระด้งแล้วโดนกวนเกิน 2 ครั้ง (ถ้ายังมีกระด้งในมือ) จะหมุนตัวขว้างกระด้งใส่คนกวน (รวมบอท) โดนแล้วล้มกระเด็น กระด้งตีลังกาลอยกลับเข้ามือแบบกัปตันอเมริกา แล้ววิ่งไปเก็บอันอื่นต่อ</li>
       <li>กระหังตายชีวิตแรก: กางแขนถือกระด้งหมุนรัวเหมือนลูกข่าง 3 รอบ ใครโดนลอยขึ้น 2 เมตร แล้วค่อยคลานแบบจิ้งจกตามเดิม</li>
       <li>แก้เครื่องค้างตอนส่งหางกระสือให้บอท (แพม/แพรวา/พี่น้อง) ถือ</li>
       <li>กระหังชีวิตสุดท้าย ถ้าโดนบอทรุมตีเกิน 3 ครั้ง (ภายใน 4 วิ) จะกลิ้งหลบ 1 ครั้ง แล้วง้างสากฟาดรอบตัว ทุกคนลอยกระเด็นขึ้นแล้วตกกระแทกพื้น</li>
@@ -854,7 +855,7 @@ const PW_LINES=['ใครเตะฟืนหนูเนี่ย!!!','ระ
 // 10 firewood designs: [length, thickness, bark tone, bend, knots, branch stub, split end]
 const LOGS=[[12,2.6,92,0,1,1,1],[14,3.0,78,.1,2,2,0],[10,2.2,100,-.08,0,1,1],[13,3.4,70,0,3,0,0],[9,2.6,86,.15,1,1,1],[15,2.4,96,-.12,2,2,0],[11,2.8,64,.05,0,1,1],[12,2,104,.18,1,2,0],[13,3.2,82,-.05,2,1,1],[10,3.6,74,.08,1,0,1]];
 const JP_LINES=['อ้าาาาาย ฟีฟ่าคับ?','พอทว่า เลือดมันเปื้อน เด้ คับ ?','อ้าย ถืกกัด บ่อ คับ???','พอทยังบ่เอาจริงสื่อๆ','กรี้ดดดดดดด','อ้ายหิวข้าวบ่อคับ','มีดบ่คมแหม','โอ้ยยยย'];
-let useBot=true,bot=null,hero='fifa';const VERSION='16.72';
+let useBot=true,bot=null,hero='fifa';const VERSION='16.73';
 const FF_LINES=['พอท อยู่ไสวะ?','เลือดเปื้อนเสื้ออ้ายแล้ว','พอท ถืกกัดบ่?','อ้ายยังบ่เอาจริงเด้อ','อ๊ากกกกกก','หิวข้าวเหนียวแล้วพอท','ไม้บ่แข็งแหม','โอ้ยยยย','ไผเห็นเกิบอ้าย','ยายอุโทรมาบ่','น้องยุไสหนิ','เกิบอ้ายเสีย','แพรวายุไส','พอทๆ ทางนี้ๆ','มาแหมะๆ','เอ้อะ!!!'];
 const BOTL=()=>bot&&!bot.jp?FF_LINES:JP_LINES,BOTNAME=()=>bot&&!bot.jp?'ฟีฟ่า':'แจคพอท';
 let night=1,cut=null,smellT=14,wakeFade=0,state='menu',player,zombies,particles,gibs,toasts,kills,gameTime,flashOn,muzzle=0,shake,invertF,spawnT,flowT,hbT,flickT,flickNext,death,dropL,dawn;
@@ -3544,13 +3545,24 @@ function khTop(k,dt){const P=player,hs=k.shit||(k.shit=new Set()),R=30,hit=(e)=>
   for(const e of[bot,subE,pam,praewa]){if(!e||e.dead||e.hidden||e.courier||(e.kdg&&e.kdg.up))continue;if(hit(e)){const[ux,uy]=tan(e);e.kdg={t:.8,T:.8,dx:ux,dy:uy,sp:80,up:28};if(e.say!==undefined&&rnd()<.6)e.say={text:['อ๊ากก!','ลอยเลย!'][(rnd()*2)|0],t:1.4};htPlay();wdPlay(e.x,e.y,.6);}}
   for(const z of zombies){if(z.kzf||z.dieOnLand||z.emerge||z.air>0)continue;if(hit(z))khFling(z,k);}
   if(rnd()<dt*30){const an=rnd()*TAU,r=8+rnd()*16;dusts.push({x:k.x+Math.cos(an)*r,y:k.y+Math.sin(an)*r*.8,h:1+rnd()*3,vx:Math.cos(an)*30-Math.sin(an)*25,vy:(Math.sin(an)*30+Math.cos(an)*25)*.6,vh:6+rnd()*10,r:2+rnd()*2,t:0,T:.8+rnd()*.5,g:130+rnd()*40|0,op:1.3});}}
+function khCapOK(e,k){if(!e)return false;if(e===player)return state==='play'&&!player.hidden&&!player.gone;
+  if(zombies.includes(e))return!(e.kzf||e.dieOnLand||e.emerge||e.air>0);if(BS.includes(e))return!['dead','carry','intro','khcarry'].includes(e.state)&&!e.hidden;
+  if(KHS.includes(e))return e!==k&&e.h<12&&!['dead','sky','away','gone','krheld','kfall','flyoff'].includes(e.ks);return!e.dead&&!e.hidden&&!e.courier;}
+function khCapNext(t,k,C){let best=null,bd=85;const L=[player,bot,subE,pam,praewa,...zombies,...BS,...KHS];   // the nearest thing it hasn't hit yet — person or monster
+  for(const e of L){if(!e||C.hit.has(e)||!khCapOK(e,k)||(e===player&&(player.fly||player.rollT>0)))continue;const d=Math.hypot(e.x-t.x,e.y-t.y);if(d<bd){bd=d;best=e;}}return best;}
+function khCapHit(t,e,ux,uy){const k=t.own;
+  if(e===player){const P=player;khDown(P);P.fly={ph:'slide',t:0,vx:ux*160,vy:uy*160,h:0,vh:0,b:3,kh:{T:1.6}};P.fallA=Math.atan2(uy,ux);toast('โดนกระด้งปาใส่ล้มกลิ้ง!');}
+  else if(zombies.includes(e))khFling(e,k);
+  else if(BS.includes(e))khKrKnock(e,ux,uy,200);
+  else if(KHS.includes(e)){khFeudEnd(e);e.ks='stun';e.t=0;e.stT=1.6;e.h=0;e.vx=ux*200;e.vy=uy*200;e.hitF=.15;}
+  else{e.kdg={t:.55,dx:ux,dy:uy,sp:200};if(e.say!==undefined&&rnd()<.7)e.say={text:['โอ๊ย!','อั๊ก! กระด้ง!'][(rnd()*2)|0],t:1.5};}
+  shake=Math.max(shake,6);htPlay();wdPlay(t.x,t.y,.8);dustPuff(t.x,t.y,6,ux,uy);}
 function khCapTray(t,dt){const C=t.cap,k=t.own;C.t+=dt;   // the thrown tray: out at them, off them, and flipping back up into its hand
   if(!KHS.includes(k)||k.ks!=='capW'){t.cap=null;t.vh=0;return;}
-  if(C.ph==='out'){const e=C.e,ok=e&&!e.dead&&!e.hidden&&!(e===player&&(player.gone||state!=='play'));if(!ok||C.t>1.1){C.ph='back';C.t=0;C.bx=t.x;C.by=t.y;C.bh=t.h;return;}
+  if(C.ph==='out'){const e=C.e,ok=khCapOK(e,k);if(!ok||C.t>1.1){C.ph='back';C.t=0;C.bx=t.x;C.by=t.y;C.bh=t.h;return;}
     const dx=e.x-t.x,dy=e.y-t.y,d=Math.hypot(dx,dy)||1,ux=dx/d,uy=dy/d;t.x+=ux*250*dt;t.y+=uy*250*dt;t.h=9;t.rot+=dt*26;t.fl=Math.PI*.5*.15;
-    if(d<9){const miss=e===player&&(player.rollT>0||player.fly);if(!miss){if(e===player){const P=player;khDown(P);P.fly={ph:'slide',t:0,vx:ux*160,vy:uy*160,h:0,vh:0,b:3,kh:{T:1.6}};P.fallA=Math.atan2(uy,ux);toast('โดนกระด้งปาใส่ล้มกลิ้ง!');}
-        else{e.kdg={t:.55,dx:ux,dy:uy,sp:200};if(e.say!==undefined&&rnd()<.7)e.say={text:['โอ๊ย!','อั๊ก! กระด้ง!'][(rnd()*2)|0],t:1.5};}
-        shake=Math.max(shake,6);htPlay();wdPlay(t.x,t.y,.8);dustPuff(t.x,t.y,6,ux,uy);}
+    if(d<9){const miss=e===player&&(player.rollT>0||player.fly);if(!miss)khCapHit(t,e,ux,uy);(C.hit||(C.hit=new Set())).add(e);
+      const nx=!miss&&(C.n||0)<3?khCapNext(t,k,C):null;if(nx){C.e=nx;C.n=(C.n||0)+1;C.t=0;if(near(t,260))swPlay(t);return;}   // off them and on to whoever is nearest — up to three more
       C.ph='back';C.t=0;C.bx=t.x;C.by=t.y;C.bh=t.h;}return;}
   const u=Math.min(1,C.t/.8),e2=u*u*(3-2*u),hx=k.x+Math.cos(k.a)*5,hy=k.y+Math.sin(k.a)*3;t.x=C.bx+(hx-C.bx)*e2;t.y=C.by+(hy-C.by)*e2;t.h=C.bh+(12-C.bh)*u+Math.sin(Math.PI*u)*46;t.fl+=dt*21;t.rot+=dt*4;   // up off them, end over end, back down into its hand
   if(u>=1){k.tr[t.i].on=true;KTR.splice(KTR.indexOf(t),1);wdPlay(k.x,k.y,.4);k.ks=k.rs||'fetch';k.t=0;k.rs=null;k.brcd=1.2;}}
