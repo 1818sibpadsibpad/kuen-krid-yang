@@ -195,7 +195,7 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
 <div id="gate"><div class="gbox"><div class="gt">ปิดปรับปรุงชั่วคราว</div><div class="gs">ใส่รหัสเพื่อเข้าเล่น</div><input id="gateIn" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="รหัส"></div></div>
 <div id="menu" class="ov">
   <div class="mbg"></div>
-  <div class="ver">v16.80</div>
+  <div class="ver">v16.81</div>
   <div id="mMain" class="mscr"><button id="langBtn" aria-label="Language">🌐</button><button id="toneBtn" type="button">🎨 โทนสี</button><div id="tonePop" class="hidden"><button data-tone="n">ปกติ</button><button data-tone="g">ขาวดำ</button><button data-tone="p">ชมพูประกายม่วง</button></div><div id="langPop" class="hidden" data-notr><button data-l="th">ไทย (Thai)</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zh">中文</button></div>
     <div class="mhead"><div class="mtitle">เอาชีวิตรอด<br><span>18</span> คืนในสวนยาง</div>
     <div class="sub">3-BIT SURVIVAL</div><div class="landtag"><i></i><span class="tl">เวอร์ชันแนวนอน</span><span class="tp">เวอร์ชันแนวตั้ง</span><i></i></div><button id="duoBtn" class="duo"><b class="newtag">ใหม่</b><span id="duoTx">✨ ขยายจอ iPhone Duo</span></button><button id="gbBtn" type="button">📟 หน้าจอเล็กแนวนอน</button></div>
@@ -215,7 +215,8 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
       <li><b>หาของกิน</b> (กล้วย, งูย่าง) หิวแล้วจะเดินช้า</li></ul></div>
     <div class="sec"><h3>🎮 ปุ่ม</h3><ul>
       <li>จอยซ้าย = เดิน · <b>ฟัน</b> · <b>ถีบ</b> · <b>กลิ้ง</b> · <b>มองรอบ</b> · <b>ไฟ</b></li></ul></div>
-    <details class="sec new"><summary>🆕 v16.80</summary><ul><li>กระด้งของกระหังโดนใคร มีฝุ่นกระเด็นฟุ้ง: พุ่งไปทางที่โดนตี วงฝุ่นรอบพื้น และฝุ่นลอยค้างช่วงตัว</li>
+    <details class="sec new"><summary>🆕 v16.81</summary><ul><li>กระด้งที่กระหังปาออกไป มีขอบไฮไลท์ขาวสว่างรอบวง มืดก็เห็นชัด</li>
+      <li>กระด้งของกระหังโดนใคร มีฝุ่นกระเด็นฟุ้ง: พุ่งไปทางที่โดนตี วงฝุ่นรอบพื้น และฝุ่นลอยค้างช่วงตัว</li>
       <li>ทุกครั้งที่กระด้งของกระหังชน/เด้งโดนใคร จะสโลว์โมชั่นชั่วครู่</li>
       <li>ซอมบี้ ผีปอบ และกระหัง ที่อยู่หลังบ้านหรือในบ้านแล้วโดนหลังคาบัง จะมีเส้นขอบสีขาวให้เห็นตัว</li>
       <li>กระหังปากระด้งได้ไม่เกิน 2 ครั้ง หลังจากนั้นวิ่งเก็บกระด้งแบบหลบทุกการโจมตี</li>
@@ -867,7 +868,7 @@ const PW_LINES=['ใครเตะฟืนหนูเนี่ย!!!','ระ
 // 10 firewood designs: [length, thickness, bark tone, bend, knots, branch stub, split end]
 const LOGS=[[12,2.6,92,0,1,1,1],[14,3.0,78,.1,2,2,0],[10,2.2,100,-.08,0,1,1],[13,3.4,70,0,3,0,0],[9,2.6,86,.15,1,1,1],[15,2.4,96,-.12,2,2,0],[11,2.8,64,.05,0,1,1],[12,2,104,.18,1,2,0],[13,3.2,82,-.05,2,1,1],[10,3.6,74,.08,1,0,1]];
 const JP_LINES=['อ้าาาาาย ฟีฟ่าคับ?','พอทว่า เลือดมันเปื้อน เด้ คับ ?','อ้าย ถืกกัด บ่อ คับ???','พอทยังบ่เอาจริงสื่อๆ','กรี้ดดดดดดด','อ้ายหิวข้าวบ่อคับ','มีดบ่คมแหม','โอ้ยยยย'];
-let useBot=true,bot=null,hero='fifa';const VERSION='16.80';
+let useBot=true,bot=null,hero='fifa';const VERSION='16.81';
 const FF_LINES=['พอท อยู่ไสวะ?','เลือดเปื้อนเสื้ออ้ายแล้ว','พอท ถืกกัดบ่?','อ้ายยังบ่เอาจริงเด้อ','อ๊ากกกกกก','หิวข้าวเหนียวแล้วพอท','ไม้บ่แข็งแหม','โอ้ยยยย','ไผเห็นเกิบอ้าย','ยายอุโทรมาบ่','น้องยุไสหนิ','เกิบอ้ายเสีย','แพรวายุไส','พอทๆ ทางนี้ๆ','มาแหมะๆ','เอ้อะ!!!'];
 const BOTL=()=>bot&&!bot.jp?FF_LINES:JP_LINES,BOTNAME=()=>bot&&!bot.jp?'ฟีฟ่า':'แจคพอท';
 let night=1,cut=null,smellT=14,wakeFade=0,state='menu',player,zombies,particles,gibs,toasts,kills,gameTime,flashOn,muzzle=0,shake,invertF,spawnT,flowT,hbT,flickT,flickNext,death,dropL,dawn;
@@ -3938,7 +3939,8 @@ function khShadow(s,k){if(k.h<1||k.h>140||k.ks==='dead'||k.ks==='sky'||k.ks==='a
 function drawKTray(s,l,t,T){const x=t.x-camX,y=t.y*K-camY-t.h,cf=Math.cos(t.fl),ry=Math.max(1,Math.abs(cf)*KH_RD*K*.85+.5),lt=khLightDir(t.x,t.y);lt.v=lightAt(t.x,t.y);   // a tray on the ground, or turning over in the air
   if(t.h>1){s.fillStyle='rgba(0,0,0,.35)';s.beginPath();s.ellipse(x,t.y*K-camY,4.5,2,0,0,TAU);s.fill();}
   s.fillStyle='#0a0908';s.beginPath();s.ellipse(x,y,KH_RD+.8,ry+.8,t.h>1?t.rot||0:0,0,TAU);s.fill();
-  khTray(s,x,y,KH_RD,ry,t.h>1?t.rot||0:0,false,lt,false,cf<0);khTray(l,x,y,KH_RD,ry,t.h>1?t.rot||0:0,true,lt,false,cf<0);}
+  khTray(s,x,y,KH_RD,ry,t.h>1?t.rot||0:0,false,lt,false,cf<0);khTray(l,x,y,KH_RD,ry,t.h>1?t.rot||0:0,true,lt,false,cf<0);
+  if(t.cap){const pu=.75+.25*Math.sin(T*18);for(const c of[s,l]){c.save();c.globalAlpha=pu;c.strokeStyle=c===l?'#fff':'#fff6d8';c.lineWidth=1;c.beginPath();c.ellipse(x,y,KH_RD+1.6,ry+1.6,t.h>1?t.rot||0:0,0,TAU);c.stroke();c.restore();}}}   // the thrown tray: a bright rim round it, lit in the dark, easy to follow
 function drawKPestle(s,l,p,T){const x=p.x-camX,y=p.y*K-camY-p.h,cx=Math.cos(p.rot)*16,cy=Math.sin(p.rot)*16*K;if(p.h>1){s.fillStyle='rgba(0,0,0,.35)';s.beginPath();s.ellipse(x,p.y*K-camY,6,2,0,0,TAU);s.fill();}
   const ld=khLD(p.x,p.y);khPestle(s,x-cx,y-cy,x+cx,y+cy,false,0,ld);khPestle(l,x-cx,y-cy,x+cx,y+cy,true,lightAt(p.x,p.y),ld);}
 function drawKFire(s,l,g,T){const x=g.x-camX,y=g.y*K-camY,f=Math.min(1,g.t/.15,(g.T-g.t)/.5);if(!(f>0))return;   // 4 m by 3 of burning ground
