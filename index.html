@@ -195,7 +195,7 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
 <div id="gate"><div class="gbox"><div class="gt">ปิดปรับปรุงชั่วคราว</div><div class="gs">ใส่รหัสเพื่อเข้าเล่น</div><input id="gateIn" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="รหัส"></div></div>
 <div id="menu" class="ov">
   <div class="mbg"></div>
-  <div class="ver">v16.77</div>
+  <div class="ver">v16.78</div>
   <div id="mMain" class="mscr"><button id="langBtn" aria-label="Language">🌐</button><button id="toneBtn" type="button">🎨 โทนสี</button><div id="tonePop" class="hidden"><button data-tone="n">ปกติ</button><button data-tone="g">ขาวดำ</button><button data-tone="p">ชมพูประกายม่วง</button></div><div id="langPop" class="hidden" data-notr><button data-l="th">ไทย (Thai)</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zh">中文</button></div>
     <div class="mhead"><div class="mtitle">เอาชีวิตรอด<br><span>18</span> คืนในสวนยาง</div>
     <div class="sub">3-BIT SURVIVAL</div><div class="landtag"><i></i><span class="tl">เวอร์ชันแนวนอน</span><span class="tp">เวอร์ชันแนวตั้ง</span><i></i></div><button id="duoBtn" class="duo"><b class="newtag">ใหม่</b><span id="duoTx">✨ ขยายจอ iPhone Duo</span></button><button id="gbBtn" type="button">📟 หน้าจอเล็กแนวนอน</button></div>
@@ -215,7 +215,9 @@ details.sec.new{margin:14px auto 4px;padding:0;border:1px solid rgba(95,211,95,.
       <li><b>หาของกิน</b> (กล้วย, งูย่าง) หิวแล้วจะเดินช้า</li></ul></div>
     <div class="sec"><h3>🎮 ปุ่ม</h3><ul>
       <li>จอยซ้าย = เดิน · <b>ฟัน</b> · <b>ถีบ</b> · <b>กลิ้ง</b> · <b>มองรอบ</b> · <b>ไฟ</b></li></ul></div>
-    <details class="sec new"><summary>🆕 v16.77</summary><ul><li>กระหังวิ่งเก็บกระด้งช้าลงเป็นความเร็วปกติ · มีคนขวาง = กลิ้งหลบ (ไม่หันมาชกแล้ว) · ติดสิ่งกีดขวาง = กระโดดข้ามแบบแพรวา</li>
+    <details class="sec new"><summary>🆕 v16.78</summary><ul><li>ซอมบี้ ผีปอบ และกระหัง ที่อยู่หลังบ้านหรือในบ้านแล้วโดนหลังคาบัง จะมีเส้นขอบสีขาวให้เห็นตัว</li>
+      <li>กระหังปากระด้งได้ไม่เกิน 2 ครั้ง หลังจากนั้นวิ่งเก็บกระด้งแบบหลบทุกการโจมตี</li>
+      <li>กระหังวิ่งเก็บกระด้งช้าลงเป็นความเร็วปกติ · มีคนขวาง = กลิ้งหลบ (ไม่หันมาชกแล้ว) · ติดสิ่งกีดขวาง = กระโดดข้ามแบบแพรวา</li>
       <li>ตายชีวิตแรก: หมุนลูกข่างจนกระด้งหลุดมือ → คลานแบบจิ้งจก → วิ่งเก็บกระด้งใบแรก → กระโดดออก 5 ม. แล้วกลิ้ง → ปาใส่ตัวที่ใกล้ที่สุด</li>
       <li>แก้กระด้งที่ตกบนพื้นบ้านแล้วหายลอยขึ้นฟ้าเอง</li>
       <li>กระหังชีวิตที่ 2 มีช่วงวิ่งเก็บกระด้งด้วย: ตอนมึน กระด้งหลุดมือไป 1 ใบ แล้วมันจะวิ่งไปเก็บ</li>
@@ -863,7 +865,7 @@ const PW_LINES=['ใครเตะฟืนหนูเนี่ย!!!','ระ
 // 10 firewood designs: [length, thickness, bark tone, bend, knots, branch stub, split end]
 const LOGS=[[12,2.6,92,0,1,1,1],[14,3.0,78,.1,2,2,0],[10,2.2,100,-.08,0,1,1],[13,3.4,70,0,3,0,0],[9,2.6,86,.15,1,1,1],[15,2.4,96,-.12,2,2,0],[11,2.8,64,.05,0,1,1],[12,2,104,.18,1,2,0],[13,3.2,82,-.05,2,1,1],[10,3.6,74,.08,1,0,1]];
 const JP_LINES=['อ้าาาาาย ฟีฟ่าคับ?','พอทว่า เลือดมันเปื้อน เด้ คับ ?','อ้าย ถืกกัด บ่อ คับ???','พอทยังบ่เอาจริงสื่อๆ','กรี้ดดดดดดด','อ้ายหิวข้าวบ่อคับ','มีดบ่คมแหม','โอ้ยยยย'];
-let useBot=true,bot=null,hero='fifa';const VERSION='16.77';
+let useBot=true,bot=null,hero='fifa';const VERSION='16.78';
 const FF_LINES=['พอท อยู่ไสวะ?','เลือดเปื้อนเสื้ออ้ายแล้ว','พอท ถืกกัดบ่?','อ้ายยังบ่เอาจริงเด้อ','อ๊ากกกกกก','หิวข้าวเหนียวแล้วพอท','ไม้บ่แข็งแหม','โอ้ยยยย','ไผเห็นเกิบอ้าย','ยายอุโทรมาบ่','น้องยุไสหนิ','เกิบอ้ายเสีย','แพรวายุไส','พอทๆ ทางนี้ๆ','มาแหมะๆ','เอ้อะ!!!'];
 const BOTL=()=>bot&&!bot.jp?FF_LINES:JP_LINES,BOTNAME=()=>bot&&!bot.jp?'ฟีฟ่า':'แจคพอท';
 let night=1,cut=null,smellT=14,wakeFade=0,state='menu',player,zombies,particles,gibs,toasts,kills,gameTime,flashOn,muzzle=0,shake,invertF,spawnT,flowT,hbT,flickT,flickNext,death,dropL,dawn;
@@ -3478,6 +3480,7 @@ function khHits(h,a,R0,arc,kick){let hit=false;
     const ux=dx/(d||1),uy=dy/(d||1);
     if(KH_AIR.includes(st)){if(k.h>26)continue;hit=true;khKnock(k,Math.cos(a),Math.sin(a),h);continue;}
     if(k.h>10)continue;hit=true;
+    if(k.ks==='fetch'&&(k.capN||0)>=2){const dx=k.x-h.x,dy=k.y-h.y,d=Math.hypot(dx,dy),sd=angDiff(a,Math.atan2(dy,dx))>=0?1:-1,nx=-Math.sin(a)*sd,ny=Math.cos(a)*sd;k.rs='fetch';k.ks='dodge';k.t=0;k.vx=(nx*.85+Math.cos(a)*.5)*170;k.vy=(ny*.85+Math.sin(a)*.5)*170;k.spin=0;k.spv=(nx>=0?1:-1)*17;swPlay(k);dustPuff(k.x,k.y,3);continue;}   // no throws left: it slips every blow and keeps going for its trays
     if(k.ks==='fetch'||k.ks==='brawl'){k.dist=(k.dist||0)+1;if(k.ks==='fetch')k.rs='fetch';if(k.dist>=1&&khCapThrow(k,h))continue;}   // pestered on its way to its trays
     if(h!==player&&k.life>=3){if(k.mobSl){k.bF=.1;continue;}const nw=performance.now()/1000;if(nw-(k.mobT||0)>4)k.mobN=0;k.mobT=nw;if(++k.mobN>3&&khMobSlam(k))continue;}   // its last life, mobbed by the others: past three blows it rolls clear and lays into all of them
     const sh=khShield(k),open=KH_OPEN.includes(st)||st==='launch'||sh<0;
@@ -3555,7 +3558,7 @@ function khBlock(k,ux,uy,from){if((k.brcd||0)>0)return false;const e=khBlocker(k
   k.dist=(k.dist||0)+1;if(k.dist>=1&&khCapThrow(k,e))return true;
   {const sd=rnd()<.5?1:-1,nx=-uy*sd,ny=ux*sd;k.ks='dodge';k.t=0;k.vx=(nx*.85+ux*.5)*150;k.vy=(ny*.85+uy*.5)*150;k.spv=sd*16;if(near(k,260))swPlay(k);return true;}
   k.ks='brawl';k.t=0;k.bt=e;k.ht=.35;k.orb=rnd()<.5?1:-1;if(near(k,300))toast('กระหังหันมาเล่นงานคนที่ขวางทาง!');return true;}
-function khCapThrow(k,e){if(!e||khN(k)<1||(e===player&&(player.hidden||player.gone)))return false;k.dist=0;k.capI=k.tr[0].on?0:1;k.capE=e;{let rx=k.x-e.x,ry=k.y-e.y,l=Math.hypot(rx,ry);if(l<.5){const a=rnd()*TAU;rx=Math.cos(a);ry=Math.sin(a);l=1;}k.rx=rx/l;k.ry=ry/l;}k.ks='capRoll';k.t=0;k.rd=0;k.spin=0;k.spv=(k.rx>=0?1:-1)*17;k.spd=0;k.fl=0;if(near(k,260))swPlay(k);if(!k.rs||k.rs==='brawl')k.rs='fetch';   // enough: a turn on the spot, and the tray goes at them
+function khCapThrow(k,e){if((k.capN||0)>=2)return false;if(!e||khN(k)<1||(e===player&&(player.hidden||player.gone)))return false;k.dist=0;k.capN=(k.capN||0)+1;k.capI=k.tr[0].on?0:1;k.capE=e;{let rx=k.x-e.x,ry=k.y-e.y,l=Math.hypot(rx,ry);if(l<.5){const a=rnd()*TAU;rx=Math.cos(a);ry=Math.sin(a);l=1;}k.rx=rx/l;k.ry=ry/l;}k.ks='capRoll';k.t=0;k.rd=0;k.spin=0;k.spv=(k.rx>=0?1:-1)*17;k.spd=0;k.fl=0;if(near(k,260))swPlay(k);if(!k.rs||k.rs==='brawl')k.rs='fetch';   // enough: a turn on the spot, and the tray goes at them
   if(near(k,300))toast('กระหังหมุนตัวขว้างกระด้ง!');return true;}
 function khTop(k,dt){const P=player,hs=k.shit||(k.shit=new Set()),R=30,hit=(e)=>{if(hs.has(e))return false;const d=Math.hypot(e.x-k.x,e.y-k.y);if(d>R)return false;hs.add(e);return true;},tan=e=>{const dx=e.x-k.x,dy=e.y-k.y,d=Math.hypot(dx,dy);return d>.5?[dx/d,dy/d]:[Math.cos(k.a),Math.sin(k.a)];};   // arms out, trays out, spinning like a top: whoever it catches goes up two metres
   if(state==='play'&&!KH_CAM&&!P.hidden&&!P.gone&&!P.fly&&!(P.rollT>0)&&hit(P)){const[ux,uy]=tan(P);khDown(P);P.fly={ph:'air',t:0,vx:ux*95,vy:uy*95,h:3,vh:155,b:0,kh:{T:1.6}};P.fallA=Math.atan2(uy,ux);shake=Math.max(shake,6);htPlay();toast('โดนกระหังหมุนฟาดลอยขึ้น!');}
@@ -5511,7 +5514,7 @@ function renderObjects(T){
         else if(rot){const cx=player.x-camX,cy=player.y*K-camY-9;c.translate(cx,cy);c.rotate(rot);c.translate(-cx,-cy);}}
       drawObj(o,T,sctx,lctx);sctx.restore();lctx.restore();if(sit){sctx.fillStyle='#3a2a1c';sctx.fillRect(e.x-camX-3.5,e.y*K-camY-1,7,2);}}
     else drawObj(o,T,sctx,lctx);}
-  drawRoof(T);krBloom();drawBoss(T);if(PRAC)pracMirror(T);e5Draw(T);if(PRAC)waterSpark(T);
+  drawRoof(T);xrayDraw();krBloom();drawBoss(T);if(PRAC)pracMirror(T);e5Draw(T);if(PRAC)waterSpark(T);
   for(const q of[subE])if(q&&q.roof>0){const ev=elevOf(q);sctx.save();lctx.save();sctx.translate(0,-ev);lctx.translate(0,-ev);withOutline(sctx,q,c=>drawP(c,T,null,q));drawP(lctx,T,gray(Math.max(70,lightAt(q.x,q.y))),q);sctx.restore();lctx.restore();}
   if(praewa&&praewa.roof>0){const ev=elevOf(praewa);sctx.save();lctx.save();sctx.translate(0,-ev);lctx.translate(0,-ev);withOutline(sctx,praewa,c=>drawP(c,T,null,praewa));drawP(lctx,T,gray(Math.max(70,lightAt(praewa.x,praewa.y))),praewa);sctx.restore();lctx.restore();}
   for(const sp of sparks){const x=sp.x-camX,y=sp.y*K-camY-sp.h,f=sp.life/(sp.L0||1),tw=Math.sin(sp.life*40+sp.x)>-.3;
@@ -5543,12 +5546,22 @@ function drawRoof(T){const hs=home&&home.hs;if(!hs||!hs.tiang)return;
 const OLC=document.createElement('canvas');OLC.width=136;OLC.height=120;const OLX=OLC.getContext('2d');
 const OLS=document.createElement('canvas');OLS.width=136;OLS.height=120;const OLSX=OLS.getContext('2d');
 let OL_PASS=false;
+const XRP=[],XRQ=[],XRT=document.createElement('canvas');XRT.width=136;XRT.height=120;const XRTX=XRT.getContext('2d');   // monsters behind or under the house: a white edge shows through
+function xrRect(){const hs=home&&home.hs;if(!hs||!hs.tiang)return null;const o=10;return{x0:hs.x*TS-o-camX,x1:(hs.x+hs.w)*TS+o-camX,y0:(hs.y*TS-o)*K-camY-ROOFH,y1:((hs.y+hs.h)*TS+o)*K-camY};}
+function xrNear(e){const R=xrRect();if(!R)return false;const sx=e.x-camX,sy=e.y*K-camY;return sx>R.x0-8&&sx<R.x1+8&&sy>R.y0&&sy-26<R.y1;}
+function xrKeep(x0,y0){let c=XRP[XRQ.length];if(!c){c=document.createElement('canvas');c.width=136;c.height=120;XRP.push(c);}const g=c.getContext('2d');g.clearRect(0,0,136,120);g.drawImage(OLS,0,0);XRQ.push({c,x0,y0});}
+function xrayDraw(){if(!XRQ.length)return;const R=xrRect();
+  for(const q of XRQ){XRTX.globalCompositeOperation='source-over';XRTX.clearRect(0,0,136,120);for(const[dx,dy]of[[-1,0],[1,0],[0,-1],[0,1]])XRTX.drawImage(q.c,dx,dy);
+    XRTX.globalCompositeOperation='destination-out';XRTX.drawImage(q.c,0,0);XRTX.globalCompositeOperation='source-in';XRTX.fillStyle='#fff';XRTX.fillRect(0,0,136,120);XRTX.globalCompositeOperation='source-over';
+    for(const c of[sctx,lctx]){c.save();if(R){c.beginPath();c.rect(R.x0,R.y0,R.x1-R.x0,R.y1-R.y0);c.clip();}c.globalAlpha=.85;c.drawImage(XRT,q.x0,q.y0);c.restore();}}   // only where the house is: a thin white ring, lit even in the dark
+  XRQ.length=0;}
 function stkSheen(s,ops){const tl=performance.now()/1000;   // a thin pale line along the top of the wood, faintly lit so it still shows in the dark
   for(const[c,a,w]of s===lctx?[[s,.36+.07*Math.sin(tl*2.2),.85]]:[[s,.7,.5]]){c.save();if(c===lctx)c.globalCompositeOperation='lighter';c.lineCap='round';c.strokeStyle=`rgba(255,238,205,${a})`;c.lineWidth=w;c.beginPath();
     for(const o of ops){if(o[5]!=='#2a2018'||o[4]<1.1)continue;c.moveTo(o[0],o[1]-.6);c.lineTo(o[2],o[3]-.6);}c.stroke();c.restore();}}
 function withOutline(s,e,fn){   // crisp dark outline around a character (the thin stick is drawn on top, unoutlined)
   const x0=Math.round(e.x-camX)-68,y0=Math.round(e.y*K-camY)-92;OLX.setTransform(1,0,0,1,0,0);OLX.clearRect(0,0,136,120);OLX.setTransform(1,0,0,1,-x0,-y0);e._stk=null;e._hp=null;OL_PASS=true;try{fn(OLX);}finally{OL_PASS=false;}
   OLSX.globalCompositeOperation='source-over';OLSX.clearRect(0,0,136,120);OLSX.drawImage(OLC,0,0);OLSX.globalCompositeOperation='source-in';OLSX.fillStyle='#0a0908';OLSX.fillRect(0,0,136,120);
+  if(s===sctx&&(e.wq||zombies.includes(e))&&xrNear(e))xrKeep(x0,y0);
   for(const[dx,dy]of[[-1,0],[1,0],[0,-1],[0,1]])s.drawImage(OLS,x0+dx,y0+dy);s.drawImage(OLC,x0,y0);rimRed(s,e,x0,y0);rimFire(s,e,x0,y0);rimWarn(s,e,x0,y0);
   if(e._stk){s.lineCap='round';for(const o of e._stk){s.strokeStyle=o[5];s.lineWidth=o[4];s.beginPath();s.moveTo(o[0],o[1]);s.lineTo(o[2],o[3]);s.stroke();}if(e._stk.hl&&s===sctx)stkSheen(s,e._stk);e._stk=null;}
   if(e._hp){s.fillStyle='#000';for(const p of e._hp)s.fillRect(p[0],p[1],1,1);e._hp=null;}}
