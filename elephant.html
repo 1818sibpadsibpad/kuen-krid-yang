@@ -1,0 +1,20 @@
+<!doctype html><html lang="th"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ช้างป่า • 18 คืนในสวนยาง</title>
+<style>
+*{box-sizing:border-box}body{background:#0a1219;color:#fff3da;margin:0;font:600 16px system-ui,sans-serif}main{margin:auto;padding:18px max(14px,env(safe-area-inset-left)) 60px;max-width:1040px}a{color:inherit;text-decoration:none}header,nav{display:flex;gap:10px;align-items:center;justify-content:space-between}header{font-size:14px;color:#d5d9cb}header a:last-child,nav a{background:#b32033;color:#fff7ec;border-radius:7px;padding:8px 15px}h1{font-size:clamp(26px,4vw,38px);margin:18px 0 10px;display:flex;align-items:center;gap:14px}h1 span{font-size:14px;color:#faab80}video{display:block;width:100%;max-height:56vh;background:black;border-radius:8px}small{font-size:13px;color:#aec6c7}nav{margin:14px 0}nav a{background:#223743;border:1px solid #4f656f}section{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}button{padding:0;background:#192732;color:inherit;font:inherit;border:2px solid transparent;overflow:hidden;border-radius:9px;cursor:pointer;text-align:left;touch-action:manipulation}button[aria-current=true]{border-color:#fe5964;background:#671826}button img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;clip-path:inset(11% 0 2%);margin-top:-6%}button span{display:block;padding:6px 8px;font-size:14px}strong{font:700 12px monospace;color:#ffbc91}h2{font-size:20px;margin:24px 0 12px}article{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}article a{display:block;font-size:14px}article img{display:block;width:100%;border-radius:6px;margin-bottom:7px}@media(max-width:690px){section{grid-template-columns:repeat(3,1fr);gap:6px}button span{font-size:13px;padding:5px}article a{font-size:12px}nav{font-size:14px}nav a{padding:7px}}@media(orientation:landscape) and (max-height:500px){main{padding-top:6px}h1{display:none}video{max-height:69vh}header{margin-bottom:6px}}
+</style><main><header><a href="cinema.html">‹ ทุกคัตซีน</a><a href="index.html?play=17.29">เข้าเกม</a></header>
+<h1>ช้างป่า <span>คืนที่ 5　/　v17.21</span></h1>
+<video playsinline controls preload="metadata" poster="e202.jpg?v=17.21" src="Elephant-17.21.mp4"></video>
+<nav><small>18 วินาที · ไม่มีเสียง</small><a href="index.html?foe=5&boss=1&v=17.29#monsters">ดูทีละเฟรม</a></nav>
+<section></section>
+<h2>ฉากในเกมคืนที่ 5</h2><article></article></main>
+<script>
+const v=document.querySelector('video');
+['ด้านหน้า','ด้านข้าง · พับหู','เดิน','กระทืบ','บอส','ยกข้ามหู'].forEach((n,i)=>{
+const b=document.createElement('button');b.innerHTML='<img alt="" src="e'+[25,115,202,318,394,492][i]+'.jpg?v=17.21"><span><strong>0'+(i+1)+'</strong> '+n+'</span>';
+b.onclick=()=>{v.currentTime=3*i;v.play().catch(()=>{});v.scrollIntoView({block:'nearest'})};document.querySelector('section').append(b)
+});
+const mark=()=>document.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-current',i===Math.min(5,Math.floor(v.currentTime/3))));
+v.ontimeupdate=mark;mark();
+const pose=Number(new URLSearchParams(location.search).get("pose"));if(pose>=1&&pose<=6){v.poster=pose===6?"e492.jpg?v=17.21":pose===2?"e115.jpg?v=17.21":pose===5?"e394.jpg?v=17.21":"e318.jpg?v=17.21";const jump=()=>{v.currentTime=(pose-1)*3;mark()};if(v.readyState)jump();else v.addEventListener("loadedmetadata",jump,{once:true})}
+[11,12,13].forEach((n,i)=>{const a=document.createElement('a');a.href='index.html?v=17.29&scene='+n+'#cinema';a.innerHTML='<img alt="" src="scene-'+n+'.webp?v=17.29"><strong>'+n+'</strong> '+['เสียงในป่า','ช้างกับกระสือ','หลังศึก'][i];document.querySelector('article').append(a)})
+</script></html>
